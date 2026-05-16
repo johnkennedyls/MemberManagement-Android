@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestión de Miembros</string>
+
+    <!-- Login -->
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_biometric">Usar huella digital</string>
+    <string name="login_forgot">¿Olvidaste tu contraseña?</string>
+    <string name="login_consent">Acepto el tratamiento de mis datos personales y biométricos conforme a la Ley 1581 de 2012</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_active_members">Miembros Activos</string>
+    <string name="dashboard_today">Registros Hoy</string>
+    <string name="dashboard_biometric_search">Identificación Biométrica 1:N</string>
+    <string name="dashboard_recent">Últimos Miembros</string>
+    <string name="dashboard_offline">📡 Modo offline. Mostrando última versión.</string>
+
+    <!-- Detail -->
+    <string name="detail_birth">Fecha Nacimiento</string>
+    <string name="detail_gender">Género</string>
+    <string name="detail_address">Dirección</string>
+    <string name="detail_validity">Vigencia Cédula</string>
+    <string name="detail_reg_date">Fecha Registro</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_email">Correo inválido</string>
+    <string name="error_invalid_password">Mínimo 6 caracteres</string>
+    <string name="error_auth_failed">Credenciales incorrectas</string>
+    <string name="error_biometric">Error biométrico</string>
+    <string name="error_no_member">No se encontró un miembro con esta huella</string>
+
+    <string name="success_identified">Miembro identificado</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394644044717",
+    "project_id": "gestion-miembros-fup",
+    "storage_bucket": "gestion-miembros-fup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394644044717:android:873adc3b945bb991ed7f24",
+        "android_client_info": {
+          "package_name": "com.example.membermanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkZPKoeBAPoAVxqRPETUDcBPuaT-wl2go"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
